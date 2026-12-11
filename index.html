@@ -320,12 +320,10 @@ Vogel, T. and NASA Hubble Mission Team (2026).
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText1");
     const AnalysisCount1 = displayWordCount("Analysis_InText1");
-    const AnalysisCount2 = displayWordCount("Analysis_InText2");
-    const AnalysisCount3 = displayWordCount("Analysis_InText3");
-    const AnalysisCount4 = displayWordCount("Analysis_InText4");
+
                                            
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount1 + AnalysisCount2 + AnalysisCount3 + AnalysisCount4;
+    const totalWordCount = IntroductionCount + AnalysisCount1;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
