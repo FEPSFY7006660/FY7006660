@@ -93,18 +93,18 @@ solar system and the milky way entirely. Creating  a whole new study of physics.
 <body style="background-color:#FFFFFF;margin-left:50px;">
   
   <h2 id="Analysis">Analysis</h3>
-    <p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText">
+    <p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText1">
 A satellite dish’s structure is a parabola.
 A structure made so if a radio wave were to collide with the structure it would deflect to a central focal point no matter where the waves lands within the parabola (Imbriale, W.A. (2002)).
 When weak signals from satellites  reach the dish, it focuses them down to a focal point. However, the signals bounce off going through a certain point but that is off the structure. 
     </p>      
 <img src="Conf1.png" alt="figure showing structure and geometry behind a parabolic dish">
-<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText">
+<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText2">
 As seen in Figure 1, the focal point is at the designated location, but the waves are simply being reflected off the parabola, and nothing can be done with them. So now,
 another reflector is put in place and so those waves collide again reflecting perpendicular to the reflector into the feed horn.
 </p>
 <img src="Conf2.png" alt="figure showing a parabolic antenna">
-<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText">
+<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText3">
 Since data is now being fed through the feed horn and it can be read, a process called “Arraying” starts.
 This technique is when 2 or more dishes combine their signal readings from a spacecraft to act like a singular large dish [NASA. (2025)].
 This increases the effective aperture, meaning there is a greater area of satellite dish to pick up radio waves, so more is picked up,
@@ -131,7 +131,7 @@ So powerful, that they rip off their own particles and accelerate them with thei
 As the star spins on its axis these beams of radiation  are directed at earth, and eventually, those radio waves reach earth and are picked up by these incredibly powerful satellite dishes.
 </p>
 <img src="conf4.png" alt="figure showing a pulsar"width="500">
-<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText">
+<p style="font-family:bahnschrift;font-size:18px;" id="Analysis_InText4">
  But why does this matter? Its because pulsars constantly emit these beams and spin on their axis hundreds of times a second, with the pulsar 1E 161348–5055  being the slowest with a spin every 6.7 hours.[Vogel, T. and NASA Hubble Mission Team (2026)]
 And astronomers believe these pulsars can be used as cosmic lighthouses, detecting when they receive radio waves from these pulsars and dictating what distance they are from earth.
 And as result, open the possibility of interstellar navigation in the future. With NASA using their Hubble telescope[Vogel, T. and NASA Hubble Mission Team (2026)] to keep on finding more pulsars to achieve that end goal, with there currently being around 3000 pulsars found by radio telescopes alone.
@@ -318,10 +318,14 @@ Vogel, T. and NASA Hubble Mission Team (2026).
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const IntroductionCount = displayWordCount("Introduction_InText1");
+    const AnalysisCount1 = displayWordCount("Analysis_InText1");
+    const AnalysisCount2 = displayWordCount("Analysis_InText2");
+    const AnalysisCount3 = displayWordCount("Analysis_InText3");
+    const AnalysisCount4 = displayWordCount("Analysis_InText4");
+                                           
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + AnalysisCount1 + AnalysisCount2 + AnalysisCount3 + AnalysisCount4;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
